@@ -19,6 +19,7 @@
     * [Lookup](https://github.com/system76/beansbooks/wiki/Account-Transaction-Lookup)  
     * [Match](https://github.com/system76/beansbooks/wiki/Account-Transaction-Match)
     * [Search](https://github.com/system76/beansbooks/wiki/Account-Transaction-Search)
+    * [Update](https://github.com/system76/beansbooks/wiki/Account-Transaction-Update)
   * Type
     * [Search](https://github.com/system76/beansbooks/wiki/Account-Type-Search)   
   * [Update](https://github.com/system76/beansbooks/wiki/Account-Update) 
