@@ -12,7 +12,7 @@
     * [Delete](https://github.com/system76/beansbooks/wiki/Account-Reconcile-Delete)  
     * [Lookup](https://github.com/system76/beansbooks/wiki/Account-Reconcile-Lookup)  
     * [Search](https://github.com/system76/beansbooks/wiki/Account-Reconcile-Search)  
-  * [Chart](https://github.com/system76/beansbooks/wiki/Account-Chart)
+  * [Search](https://github.com/system76/beansbooks/wiki/Account-Search)
   * Transaction
     * [Cancel](https://github.com/system76/beansbooks/wiki/Account-Transaction-Cancel)  
     * [Create](https://github.com/system76/beansbooks/wiki/Account-Transaction-Create)
